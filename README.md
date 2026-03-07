@@ -1,1 +1,0 @@
-# Cosmetic_Skincare_prediction
